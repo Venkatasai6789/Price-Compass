@@ -1,0 +1,110 @@
+{
+  "users": [
+    {
+      "id": "usr_0db310e96307",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781092812",
+      "email": "testuser_1781092812@domain.com",
+      "password_hash": "$2b$12$oFCDDoSU5h6tLKmjR7JxOe.EXF.HfXHN1bu.bC5enduqj.xXE80HW",
+      "created_at": "2026-06-10T12:00:13Z",
+      "favorites": [
+        "prod_boat_boat_airdopes_141_wireless_earbuds"
+      ]
+    },
+    {
+      "id": "usr_6e20d2d3c897",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781092932",
+      "email": "testuser_1781092932@domain.com",
+      "password_hash": "$2b$12$Xu2HlZ7Em3QuE4qz5uFFTeLFwqcPoL63qQA9g5a96YV5k7PjEMF56",
+      "created_at": "2026-06-10T12:02:13Z",
+      "favorites": [
+        "prod_boat_boat_airdopes_141_wireless_earbuds"
+      ]
+    },
+    {
+      "id": "usr_58c5dc0929fb",
+      "first_name": "Tester",
+      "last_name": "User",
+      "username": "testuser123",
+      "email": "testuser123@example.com",
+      "password_hash": "$2b$12$b1oXO.9xmZ5p3zM04yMxb.gcaifqONpgnQEqqYBXLn3aTtP1NuPNC",
+      "created_at": "2026-06-10T12:06:42Z",
+      "favorites": [
+        "prod_iphone_iphone_16_plus_256_gb_5g_mobile_phone_with_camera_con"
+      ]
+    },
+    {
+      "id": "usr_6b51ecc4e447",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781093639",
+      "email": "testuser_1781093639@domain.com",
+      "password_hash": "$2b$12$CZpxMLi62lWMYeatCl700u1I813sD/xDAQrgSxngW2Rk.pkE0aWe.",
+      "created_at": "2026-06-10T12:13:59Z",
+      "favorites": [
+        "prod_boat_boat_airdopes_141_wireless_earbuds"
+      ]
+    },
+    {
+      "id": "usr_f129c338f7da",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781095047",
+      "email": "testuser_1781095047@domain.com",
+      "password_hash": "$2b$12$2bPPaRd6S4zCAnRpL22/ueWaPgKS7fEPdyYx6VEUHFTIMZCU5bCNC",
+      "created_at": "2026-06-10T12:37:28Z",
+      "favorites": [
+        "prod_samsung_samsung_galaxy_s24_5g_snapdragon_marble_gray_256_gb"
+      ]
+    },
+    {
+      "id": "usr_43387f87f91c",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781095309",
+      "email": "testuser_1781095309@domain.com",
+      "password_hash": "$2b$12$Wbpu5y8EYQLuU3FZ8dQmzOx8LSpvVqrGFrRs8d0OqHxUsqjLe9Ghm",
+      "created_at": "2026-06-10T12:41:49Z",
+      "favorites": [
+        "prod_samsung_samsung_galaxy_s24_5g_snapdragon_marble_gray_256_gb"
+      ]
+    },
+    {
+      "id": "usr_05fa62ea00ec",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781095419",
+      "email": "testuser_1781095419@domain.com",
+      "password_hash": "$2b$12$8kfkCva4rmCBshoHtgd0MOEIaom8.DtwPFdhL1i8MDGFOr1AeGgWa",
+      "created_at": "2026-06-10T12:43:40Z",
+      "favorites": []
+    },
+    {
+      "id": "usr_1efdf7cdff23",
+      "first_name": "Test",
+      "last_name": "User",
+      "username": "testuser_1781095555",
+      "email": "testuser_1781095555@domain.com",
+      "password_hash": "$2b$12$ni0DA7JvwcHbsZG6etcMK.EOBbdUuErwnzK9fb/0HmwH9kry5N/ei",
+      "created_at": "2026-06-10T12:45:55Z",
+      "favorites": [
+        "prod_samsung_samsung_galaxy_s24_5g_snapdragon_marble_gray_256_gb"
+      ]
+    },
+    {
+      "id": "usr_b824b83601bf",
+      "first_name": "Venkat",
+      "last_name": "Sai",
+      "username": "venkat",
+      "email": "p.venkatasai07@gmail.com",
+      "password_hash": "$2b$12$ULyZekCywg6U0YYt678yUeHbc9ZoqonyKmNCFd9I7dofIiPhRkjeC",
+      "created_at": "2026-07-31T16:40:01Z",
+      "favorites": [
+        "prod_samsung_samsung_galaxy_s24_5g_snapdragon_amber_yellow_128_gb"
+      ]
+    }
+  ]
+}

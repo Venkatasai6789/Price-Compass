@@ -1,0 +1,88 @@
+{
+  "searches": {
+    "9711b43bd1b6e063e413b94de993311e": {
+      "query": "boat earbuds",
+      "category": "electronics",
+      "product_ids": [
+        "prod_boat_boat_airdopes_161_adv_4mic_enx_50h_batteryfast_charge13",
+        "prod_boat_boat_airdopes_161163asap_charge40_h_battery_stream_ad_f",
+        "prod_air_air_clips_wireless_open_ear_earbuds_with_chrome_finish_a",
+        "prod_buds_buds_mini_truly_wireless_earbuds_2026_half_inear_design",
+        "prod_airdopes_airdopes_219_4mics_enx_40h_battery_best_in_segment_",
+        "prod_airdopes_airdopes_163_in_ear_earbuds_with_40_hrs_battery_fas",
+        "prod_master_master_buds_sound_by_bose_inear_bluetooth_earbuds_up_"
+      ],
+      "cached_at": "2026-08-01T13:28:12Z",
+      "ttl_minutes": 15
+    },
+    "ee490ba5c9e7b4593f2631bceca4a2e5": {
+      "query": "floral dress",
+      "category": "fashion",
+      "product_ids": [
+        "prod_women_women_dress",
+        "prod_womens_womens_green_yellow_floral_printed_anarkali_maxi_dres",
+        "prod_womens_womens_black_floral_print_mini_dress_with_bell_sleeve",
+        "prod_scarlet_scarlet_dress_red_floral_fitandflare_mini"
+      ],
+      "cached_at": "2026-08-01T13:28:40Z",
+      "ttl_minutes": 15
+    },
+    "dc0adf7118209e8ee194892ebb879711": {
+      "query": "samsung galaxy s24",
+      "category": "electronics",
+      "product_ids": [
+        "prod_samsung_samsung_galaxy_s24_5g_snapdragon",
+        "prod_nord_nord_6_12gb256gb_fresh_mint_snapdragon_8s_gen_4_segment",
+        "prod_nord_nord_ce6_lite_hyper_black_128gb_8gb",
+        "prod_galaxy_galaxy_s24_5g_ai_smartphone",
+        "prod_n_n6_128gb_4gb_midnight_green"
+      ],
+      "cached_at": "2026-08-01T13:28:55Z",
+      "ttl_minutes": 15
+    },
+    "9c7cdb2c639cb3811f5b474ea9c97325": {
+      "query": "iphone 15",
+      "category": "electronics",
+      "product_ids": [
+        "prod_apple_apple_iphone_15",
+        "prod_iphone_iphone_13_128gb_midnight",
+        "prod_iphone_iphone_air_1_tb_thinnest_iphone_ever_1663_cm_65_displ",
+        "prod_generic_15_16gb512gb_infinite_black_indias_first_snapdragon_",
+        "prod_nord_nord_ce6_lite_hyper_black_128gb_8gb"
+      ],
+      "cached_at": "2026-08-01T13:29:09Z",
+      "ttl_minutes": 15
+    },
+    "72ff5adc49cc5e07421af47a09769818": {
+      "query": "nike shoes",
+      "category": "shoes",
+      "product_ids": [
+        "prod_curtisa_curtisa_mens_synthetic_sneakers",
+        "prod_mens_mens_smart_casual_leather_sneakers",
+        "prod_nike_nike_mens_downshifter_14_running_shoes",
+        "prod_nike_nike_mens_revolution_8_running_shoes"
+      ],
+      "cached_at": "2026-08-01T13:29:34Z",
+      "ttl_minutes": 15
+    },
+    "28dece98f9ec06cdb78b103546c16332": {
+      "query": "water bottle",
+      "category": "home",
+      "product_ids": [
+        "prod_aquench_aquench_lean_1_litre_dual_color_stainless_steel_wate",
+        "prod_aanami_aanami_reusable_travel_glass_drinking_fridge_bottles_"
+      ],
+      "cached_at": "2026-08-01T13:29:50Z",
+      "ttl_minutes": 15
+    },
+    "aac665a5270dcf1d0a418fed3a76ea92": {
+      "query": "samsung galaxy s24 5g snapdragon",
+      "category": "mobiles",
+      "product_ids": [
+        "prod_samsung_samsung_galaxy_s24_5g_snapdragon"
+      ],
+      "cached_at": "2026-07-31T18:53:06Z",
+      "ttl_minutes": 15
+    }
+  }
+}

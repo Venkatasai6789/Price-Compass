@@ -1,0 +1,327 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PriceCompass — Dynamic E-Commerce Price Comparison</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+
+  <!-- Top Marquee -->
+  <div class="ticker-wrap" aria-hidden="true">
+    <div class="ticker">
+      <span>AMAZON INDIA &bull; FLIPKART &bull; MEESHO &bull; MYNTRA &bull; AJIO &bull; ENGINE 2026 ARCHITECTURE &bull; MULTI-THREADED SCRAPER &bull; BOT BLOCK RESILIENT &bull; DYNAMIC PRICE CHECK &bull;</span>
+      <span>AMAZON INDIA &bull; FLIPKART &bull; MEESHO &bull; MYNTRA &bull; AJIO &bull; ENGINE 2026 ARCHITECTURE &bull; MULTI-THREADED SCRAPER &bull; BOT BLOCK RESILIENT &bull; DYNAMIC PRICE CHECK &bull;</span>
+    </div>
+  </div>
+
+  <!-- Main Header -->
+  <header class="main-header">
+    <div class="header-container">
+      <a href="#" class="logo" id="logo-trigger" aria-label="PriceCompass Home">
+        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="10"/>
+          <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+        </svg>
+        <span>PRICECOMPASS</span>
+      </a>
+      
+      <nav class="nav-links" aria-label="Desktop Navigation">
+        <a href="#" class="nav-link active" id="nav-btn-home">DEALS</a>
+        <a href="#" class="nav-link" id="nav-btn-watchlist">WATCHLIST<span class="badge" id="nav-watchlist-count" style="display:none;">0</span></a>
+      </nav>
+      
+      <div class="header-actions">
+        <form class="header-search-box" id="header-search-form" role="search">
+          <input type="search" id="header-search-input" placeholder="SEARCH PRODUCTS..." required aria-label="Search items">
+          <button type="submit" aria-label="Execute search">
+            <svg xmlns="http://www.w3.org/2000/svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+            </svg>
+          </button>
+        </form>
+        
+        <div id="auth-nav-container">
+          <button class="btn btn-secondary btn-sm" id="btn-header-login">LOGIN</button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Notification Toast Container -->
+  <div class="toast-container" id="toast-container" aria-live="polite"></div>
+
+  <!-- Content Wrapper -->
+  <main class="content-wrapper">
+
+    <!-- HERO SECTION -->
+    <section class="hero-section" id="hero-view">
+      <div class="hero-grid">
+        <div class="hero-left">
+          <h1 class="hero-title font-display">COMPARE<br>PRICES<br><span class="text-blue">DYNAMICALLY</span></h1>
+          <p class="hero-subtitle">India's premium multi-channel e-commerce scanner. Scan Amazon, Flipkart, Meesho, Myntra, and AJIO side-by-side. Bypass bot detection shields to check real-time pricing.</p>
+          
+          <!-- URL Paste Container -->
+          <div class="url-lookup-container">
+            <h2 class="form-title font-geom">PASTE PRODUCT URL TO COMPARE</h2>
+            <form class="url-form" id="hero-url-form">
+              <input type="url" id="hero-url-input" placeholder="PASTE AMAZON, FLIPKART, MEESHO, MYNTRA, OR AJIO LINK..." required>
+              <button type="submit" class="btn btn-primary">COMPARE</button>
+            </form>
+            <p class="form-hint">Automatically parses product titles and maps matching listings across alternative networks.</p>
+          </div>
+        </div>
+        
+        <!-- Interactive Radar Dashboard -->
+        <div class="hero-right">
+          <div class="radar-dashboard tilt-card" id="hero-radar-card">
+            <div class="radar-header">
+              <span class="tag live">PRICE COMPASS ENGINE</span>
+              <div class="radar-indicator">
+                <span class="radar-pulse-dot"></span>
+                <span>SCANNER ON</span>
+              </div>
+            </div>
+            
+            <div class="dashboard-body">
+              <!-- Left Column: Product Mock Card -->
+              <div class="mock-product-preview">
+                <div class="mock-img-box">
+                  <svg viewBox="0 0 100 80" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <path d="M10,60 C25,45 45,35 65,40 C75,42 85,30 90,40 C95,50 92,65 85,70 C75,75 55,72 45,72 C35,72 20,75 10,60 Z" fill="none" stroke="var(--text-secondary)" stroke-width="2"/>
+                    <path d="M10,60 C20,63 35,65 50,65 C65,65 80,65 85,63" fill="none" stroke="var(--accent-blue)" stroke-width="3"/>
+                  </svg>
+                </div>
+                <div class="mock-product-details">
+                  <span class="mock-brand">NIKE AIR</span>
+                  <span class="mock-title">PEAK RUNNER v2</span>
+                  <div class="mock-price-badge">
+                    <span class="mock-price-label">SCANNED PRICE</span>
+                    <span class="mock-price-value" id="radar-mock-price">₹10,295</span>
+                  </div>
+                </div>
+              </div>
+              
+              <!-- Right Column: Store comparative nodes -->
+              <div class="dashboard-nodes-list">
+                <!-- Flipkart Node -->
+                <div class="radar-node active-cheapest" data-query="shoes" data-price="₹10,295" data-store="Flipkart">
+                  <div class="node-left">
+                    <div class="radar-node-icon">
+                      <img src="/static/logos/flipkart.svg" alt="Flipkart" onerror="this.style.display='none'">
+                    </div>
+                    <span class="radar-node-label">FLIPKART</span>
+                  </div>
+                  <span class="node-price text-emerald">₹10,295</span>
+                </div>
+                
+                <!-- Amazon Node -->
+                <div class="radar-node" data-query="nike shoes" data-price="₹10,995" data-store="Amazon">
+                  <div class="node-left">
+                    <div class="radar-node-icon">
+                      <img src="/static/logos/amazon.svg" alt="Amazon" onerror="this.style.display='none'">
+                    </div>
+                    <span class="radar-node-label">AMAZON</span>
+                  </div>
+                  <span class="node-price">₹10,995</span>
+                </div>
+                
+                <!-- Myntra Node -->
+                <div class="radar-node" data-query="jackets" data-price="₹10,795" data-store="Myntra">
+                  <div class="node-left">
+                    <div class="radar-node-icon">
+                      <img src="/static/logos/myntra.svg" alt="Myntra" onerror="this.style.display='none'">
+                    </div>
+                    <span class="radar-node-label">MYNTRA</span>
+                  </div>
+                  <span class="node-price">₹10,795</span>
+                </div>
+                
+                <!-- Ajio Node -->
+                <div class="radar-node" data-query="tshirts" data-price="₹10,999" data-store="Ajio">
+                  <div class="node-left">
+                    <div class="radar-node-icon">
+                      <img src="/static/logos/ajio.svg" alt="Ajio" onerror="this.style.display='none'">
+                    </div>
+                    <span class="radar-node-label">AJIO</span>
+                  </div>
+                  <span class="node-price">₹10,999</span>
+                </div>
+                
+                <!-- Meesho Node -->
+                <div class="radar-node" data-query="smart watch" data-price="₹11,499" data-store="Meesho">
+                  <div class="node-left">
+                    <div class="radar-node-icon">
+                      <img src="/static/logos/meesho.png" alt="Meesho" onerror="this.style.display='none'">
+                    </div>
+                    <span class="radar-node-label">MEESHO</span>
+                  </div>
+                  <span class="node-price">₹11,499</span>
+                </div>
+              </div>
+            </div>
+            
+            <div class="radar-telemetry">
+              <div class="telemetry-log" id="telemetry-terminal-text">IDLE // STANDBY FOR SCAN TARGET...</div>
+              <div class="telemetry-speed" id="telemetry-speed-rate">SPEED: 0ms</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CATEGORY PILLS BAR -->
+    <div class="category-bar">
+      <div class="category-scroll" id="category-pills-list" role="tablist" aria-label="Product categories">
+        <!-- loaded dynamically -->
+      </div>
+    </div>
+
+    <!-- SEARCH & DEALS SECTION -->
+    <section class="products-section">
+      <div class="section-header">
+        <div class="title-area">
+          <h2 class="section-title font-display" id="grid-title-display">TRENDING DEALS</h2>
+          <span class="timestamp-meta" id="grid-meta-display">Pre-fetched dynamically</span>
+        </div>
+        
+        <div class="filter-controls" id="search-filters-bar" style="display: none;">
+          <div class="sort-wrapper">
+            <span>SORT BY</span>
+            <select id="grid-sort-select" aria-label="Sort product search grid">
+              <option value="relevance">RELEVANCE</option>
+              <option value="price_asc">PRICE: LOW TO HIGH</option>
+              <option value="price_desc">PRICE: HIGH TO LOW</option>
+              <option value="rating">RATING</option>
+              <option value="discount">DISCOUNT</option>
+            </select>
+          </div>
+        </div>
+      </div>
+
+      <!-- Skeletons & Products grid -->
+      <div class="products-grid" id="main-products-grid">
+        <!-- filled by javascript -->
+      </div>
+    </section>
+
+    <!-- PRICE DROPS ALERT BANNER -->
+    <section class="drops-banner">
+      <div class="drops-banner-grid">
+        <div class="drops-text-col">
+          <span class="drops-label">24/7 SCANNER</span>
+          <h2 class="drops-title font-display">SUBSCRIBE TO PRICE DROPS</h2>
+          <p class="drops-desc">Enter your target item details and email address. Our background workers track items hourly, sending you an immediate alert the moment pricing falls below your limit.</p>
+        </div>
+        <div class="drops-form-col">
+          <form class="drops-alert-form" id="drops-alert-form">
+            <div class="form-row">
+              <div class="input-group">
+                <input type="text" id="alert-product-name" placeholder="PRODUCT (E.G. IPHONE 15)" required aria-label="Product name">
+              </div>
+              <div class="input-group">
+                <input type="number" id="alert-target-price" placeholder="TARGET PRICE (₹)" required aria-label="Target price in rupees">
+              </div>
+            </div>
+            <div class="input-group">
+              <input type="email" id="alert-user-email" placeholder="YOUR EMAIL ADDRESS" required aria-label="Email address">
+            </div>
+            <button type="submit" class="btn btn-secondary btn-block">CREATE PRICE ALERT</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Bottom Neon Marquee -->
+  <div class="ticker-wrap bottom-ticker" aria-hidden="true">
+    <div class="ticker">
+      <span>SECURE PARALLEL SCRAPING &bull; REAL-TIME MATCHING ENGINE &bull; 100% TRANSPARENT PRICES &bull; SECURE WATCHLISTS &bull; DEALS TRACKER &bull;</span>
+      <span>SECURE PARALLEL SCRAPING &bull; REAL-TIME MATCHING ENGINE &bull; 100% TRANSPARENT PRICES &bull; SECURE WATCHLISTS &bull; DEALS TRACKER &bull;</span>
+    </div>
+  </div>
+
+  <!-- Main Footer -->
+  <footer class="main-footer">
+    <div class="footer-container">
+      <div>
+        <div class="footer-brand font-display">PRICECOMPASS</div>
+        <div class="footer-credits">&copy; 2026 PriceCompass. Experimental parallel scraper engine. All prices crawled live.</div>
+      </div>
+      <div class="footer-links">
+        <a href="#" id="footer-link-home">DEALS</a>
+        <a href="#" id="footer-link-watchlist">WATCHLIST</a>
+        <a href="#" id="footer-link-lookup">COMPARE LINK</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- MOBILE NAVIGATION DOCK (Sticky Bottom Thumb Reach) -->
+  <nav class="mobile-dock" aria-label="Mobile Navigation Dock">
+    <button class="mobile-dock-btn active" id="dock-btn-deals">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <polygon points="12 2 2 22 22 22 12 2"/>
+      </svg>
+      <span>DEALS</span>
+    </button>
+    <button class="mobile-dock-btn" id="dock-btn-search">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/>
+      </svg>
+      <span>SEARCH</span>
+    </button>
+    <button class="mobile-dock-btn" id="dock-btn-watchlist">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/>
+      </svg>
+      <span>WATCHLIST</span>
+    </button>
+    <button class="mobile-dock-btn" id="dock-btn-auth">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/>
+      </svg>
+      <span>ACCOUNT</span>
+    </button>
+  </nav>
+
+  <!-- MODAL BACKDROP (overlay for details / auth) -->
+  <div class="modal-backdrop" id="app-modal-backdrop">
+    <!-- Dialog container -->
+    <div class="modal-dialog" id="app-modal-dialog">
+      <!-- close button -->
+      <button class="modal-close" id="btn-modal-close" aria-label="Close dialog">&times;</button>
+      
+      <!-- Content injected by JS -->
+      <div id="modal-content-area"></div>
+    </div>
+  </div>
+
+  <!-- WATCHLIST DRAWER (favorites tray sliding from right) -->
+  <div class="drawer-backdrop" id="app-drawer-backdrop">
+    <div class="drawer-panel" id="app-drawer-panel">
+      <div class="drawer-header">
+        <h2 class="drawer-title">YOUR WATCHLIST</h2>
+        <button class="drawer-close" id="btn-drawer-close" aria-label="Close watchlist">&times;</button>
+      </div>
+      <div class="drawer-body" id="app-drawer-body">
+        <!-- Watchlist elements -->
+      </div>
+    </div>
+  </div>
+
+  <!-- App logic script -->
+  <script src="/static/app.js"></script>
+</body>
+</html>

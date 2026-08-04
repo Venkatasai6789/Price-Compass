@@ -1,0 +1,38 @@
+{
+  "trending": [
+    {
+      "product_id": "prod_women_women_dress",
+      "canonical_title": "Women Dress",
+      "brand": "Women",
+      "image_url": "https://m.media-amazon.com/images/I/71f+6wuBVuL._AC_UL320_.jpg",
+      "best_price": 2483,
+      "best_store": "Amazon",
+      "best_url": "https://www.amazon.in/sspa/click?ie=UTF8&spc=MTo0ODcyMTY1MDY0ODc1MjU4OjE3ODU2MTA2OTg6c3BfYXRmOjMwMTIzMTU2OTAwNDkzMjo6MDo6&url=%2FT-U-N-ALL-THINGS-UBER-NICE%2Fdp%2FB0CYCH11KJ%2Fref%3Dsr_1_1_sspa%3Fdib%3DeyJ2IjoiMSJ9.kqrrehX9wR1WRpxZQKBobO1CSN54lUaWX4M0_zsPGv7LpIFbU0BV9lsk3cjZXCMyDnfTDy1tSDB-EMJxOTz91OmKMrNAG8EhITOvHugxSIZnRPvoSLkkCAGz2H6Ccc5xLm808lX-rJEI90l0tGs_TqRQWxLqQSUOh8ZeAOCCFtu_227TiD8ckAw5t85KV4AI5T7-vcP_LutPs_TVpj2Lc5wm0-yJ3IUzwb5PatRDCxJ8KS4ccFhTVjfOSRM7LTcplJtrR4XOmuZZ8jKiaGSEGB6WV1GkGkr2-XCAHtHl0Ig.gro6Dg5-V1ffpwvqPh3vdlb8B0vc-6QjdwKpOVsSyW0%26dib_tag%3Dse%26keywords%3Dfloral%2Bdress%26qid%3D1785610698%26sr%3D8-1-spons%26aref%3D2jJ1ueiyQs%26sp_csd%3Dd2lkZ2V0TmFtZT1zcF9hdGY%26psc%3D1&aref=2jJ1ueiyQs&sp_cr=ZAZ",
+      "discount_percent": 59,
+      "category": "fashion"
+    },
+    {
+      "product_id": "prod_samsung_samsung_galaxy_s24_5g_snapdragon",
+      "canonical_title": "Samsung Galaxy S24 5G Snapdragon",
+      "brand": "Samsung",
+      "image_url": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/i/b/d/-original-imahfz2tuqdczpfg.jpeg?q=70",
+      "best_price": 49999,
+      "best_store": "Flipkart",
+      "best_url": "https://www.flipkart.com/samsung-galaxy-s24-5g-snapdragon-onyx-black-128-gb/p/itm3469a7107606f?pid=MOBHDVFKSSHPUYHB&lid=LSTMOBHDVFKSSHPUYHBXUF3VR&marketplace=FLIPKART&q=samsung+galaxy+s24&store=tyy%2F4io&srno=s_1_5&otracker=search&fm=organic&iid=2f37b437-022d-48d9-b141-15418e6e4c9b.MOBHDVFKSSHPUYHB.SEARCH&ppt=None&ppn=None&ssid=upuyqeq9j40000001785610729109&qH=3d579b003fa1fa21&ov_redirect=true",
+      "discount_percent": 33,
+      "category": "mobiles"
+    },
+    {
+      "product_id": "prod_apple_apple_iphone_15",
+      "canonical_title": "Apple iPhone 15",
+      "brand": "Apple",
+      "image_url": "https://rukminim2.flixcart.com/image/312/312/xif0q/mobile/h/d/9/-original-imagtc2qzgnnuhxh.jpeg?q=70",
+      "best_price": 58900,
+      "best_store": "Flipkart",
+      "best_url": "https://www.flipkart.com/apple-iphone-15-pink-128-gb/p/itm7579ed94ca647?pid=MOBGTAGPNMZA5PU5&lid=LSTMOBGTAGPNMZA5PU5AVZNIR&marketplace=FLIPKART&q=iphone+15&store=tyy%2F4io&srno=s_1_5&otracker=search&fm=organic&iid=be23353e-e734-4527-9c9e-3fcca4ccdf77.MOBGTAGPNMZA5PU5.SEARCH&ppt=None&ppn=None&ssid=i45yp4ogxc0000001785610743857&qH=2f54b45b321e3ae5&ov_redirect=true",
+      "discount_percent": 1,
+      "category": "mobiles"
+    }
+  ],
+  "last_refreshed": "2026-08-01T13:29:50Z"
+}

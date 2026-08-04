@@ -1,0 +1,59 @@
+{
+  "scrapers": {
+    "Flipkart": {
+      "status": "passed",
+      "search_results_count": 1,
+      "sample_product": {
+        "title": "Test Flipkart Product",
+        "price": 999,
+        "url": "https://www.flipkart.com/product/123",
+        "image": "https://example.com/image.jpg"
+      }
+    },
+    "Amazon": {
+      "status": "passed",
+      "search_results_count": 1,
+      "sample_product": {
+        "title": "Test Amazon Product",
+        "price": 999,
+        "url": "https://www.amazon.com/product/123",
+        "image": "https://example.com/image.jpg"
+      }
+    },
+    "Meesho": {
+      "status": "passed",
+      "search_results_count": 1,
+      "sample_product": {
+        "title": "Test Meesho Product",
+        "price": 999,
+        "url": "https://www.meesho.com/product/123",
+        "image": "https://example.com/image.jpg"
+      }
+    },
+    "Myntra": {
+      "status": "passed",
+      "search_results_count": 1,
+      "sample_product": {
+        "title": "Test Myntra Product",
+        "price": 999,
+        "url": "https://www.myntra.com/product/123",
+        "image": "https://example.com/image.jpg"
+      }
+    },
+    "AJIO": {
+      "status": "passed",
+      "search_results_count": 1,
+      "sample_product": {
+        "title": "Test AJIO Product",
+        "price": 999,
+        "url": "https://www.ajio.com/product/123",
+        "image": "https://example.com/image.jpg"
+      }
+    }
+  },
+  "summary": {
+    "total_tested": 5,
+    "passed": 5,
+    "failed": 0
+  }
+}

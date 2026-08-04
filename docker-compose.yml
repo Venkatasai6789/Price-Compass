@@ -1,0 +1,24 @@
+version: '3.8'
+
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      - APP_ENV=production
+      - SECRET_KEY=your-production-secret-key-please-change-in-env
+      - ALLOWED_ORIGINS=https://t-20.lovable.app,http://localhost:3000,http://localhost:8000
+      - MOCK_SCRAPE=true  # Set to false to run actual scrapers in production
+      - PORT=8000
+      - HOST=0.0.0.0
+    volumes:
+      # Persist the database files
+      - db_data:/app/db
+      # Persist logs
+      - log_data:/app/logging
+    restart: always
+
+volumes:
+  db_data:
+  log_data:

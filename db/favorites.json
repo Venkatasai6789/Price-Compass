@@ -1,0 +1,35 @@
+{
+  "favorites": {
+    "usr_f129c338f7da": [
+      {
+        "product_id": "prod_samsung_samsung_galaxy_s24_5g_snapdragon_marble_gray_256_gb",
+        "saved_at": "2026-06-10T12:37:30Z"
+      }
+    ],
+    "usr_43387f87f91c": [
+      {
+        "product_id": "prod_samsung_samsung_galaxy_s24_5g_snapdragon_marble_gray_256_gb",
+        "saved_at": "2026-06-10T12:41:51Z"
+      }
+    ],
+    "usr_05fa62ea00ec": [],
+    "usr_1efdf7cdff23": [
+      {
+        "product_id": "prod_samsung_samsung_galaxy_s24_5g_snapdragon_marble_gray_256_gb",
+        "saved_at": "2026-06-10T12:45:57Z"
+      }
+    ],
+    "usr_58c5dc0929fb": [
+      {
+        "product_id": "prod_iphone_iphone_16_plus_256_gb_5g_mobile_phone_with_camera_con",
+        "saved_at": "2026-06-10T12:48:05Z"
+      }
+    ],
+    "usr_b824b83601bf": [
+      {
+        "product_id": "prod_samsung_samsung_galaxy_s24_5g_snapdragon_amber_yellow_128_gb",
+        "saved_at": "2026-07-31T16:40:31Z"
+      }
+    ]
+  }
+}
